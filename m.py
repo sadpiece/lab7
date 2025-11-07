@@ -51,13 +51,13 @@ if file_2_r != None and file_2_w != None:
             count += 1
 
             if count == 10:
-                file_2_w.write(f"{row:5d}.{line}\n")
+                file_2_w.write(f"{row:5d} {line}\n")
                 row += 1
                 line = ""
                 count = 0
 
         if line:
-            file_2_w.write(f"{row:5d}.{line}")
+            file_2_w.write(f"{row:5d} {line}")
     else:
         print("File TF2_1.txt is empty!")
 
